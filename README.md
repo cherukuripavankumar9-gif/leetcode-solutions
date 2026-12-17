@@ -2,8 +2,8 @@
 
 ## Student Information
 
-- **Name:** Kuppala Lohitha Tanmaye
-- **SRN:** R25EQ037
+- **Name:** Cherukuri Pavan kumar
+- **SRN:** R25EQ016
 - **Course:** Portfolio Building
 - **Activity:** Activity 6 – LeetCode Practice & Portfolio Integration
 - **Program:** B.Tech – Information Science and Engineering (ISE)

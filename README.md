@@ -141,6 +141,6 @@ Through this activity, I gained practical experience in:
 
 ## Author
 
-**Kuppala Lohitha Tanmaye**  
+**Cherukuri Pavan kumar**  
 B.Tech – Information Science and Engineering (ISE)  
 REVA University
